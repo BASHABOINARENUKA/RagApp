@@ -285,5 +285,4 @@ Through this project, I gained practical experience in:
 
 Renuka Bashaboina
 
-Built as part of a Generative AI Internship project focused on document intelligence and Retrieval-Augmented Generation systems.
 
